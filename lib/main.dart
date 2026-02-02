@@ -41,9 +41,10 @@ class HomePage extends StatelessWidget {
             SizedBox(height: 20), // Adds space between widgets
             // TASK 5: Change the subtitle text
             Text(
-              'This is my first modification.',
+              'This is my first mod.',
               style: TextStyle(fontSize: 16, color: Colors.grey),
             ),
+            Text('Created by: Prosper Olusegun Joseph'),
             SizedBox(height: 20),
             ElevatedButton(
               onPressed: () {
